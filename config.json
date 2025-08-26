@@ -1,0 +1,16 @@
+{
+    "jcookies": "jcookies.json",
+    "extra_url": "/?lat=-12.0&lng=-77.0&zoom=15.0",
+    "target_area": {
+        "chunk_x": 500,
+        "chunk_y": 1000,
+        "init_x": 100,
+        "init_y": 200
+    },
+    "image_path": "input.png",
+    "browser_config": {
+        "user_data_dir": "./tempchrome",
+        "channel": "chrome",
+        "executable_path": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "exampleemail1@gmail.com": {
+    "name": "j",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.EXAMPLECOOKIE",
+    "domain": ".backend.wplace.live",
+    "path": "/",
+    "expires": 1757000000.000000,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  "exampleemail2@gmail.com": {
+    "name": "j",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.EXAMPLECOOKIE",
+    "domain": ".backend.wplace.live",
+    "path": "/",
+    "expires": 1757000001.000000,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+}
